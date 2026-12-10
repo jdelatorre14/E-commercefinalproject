@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Wave Order Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="phone">
+    <header>
+      <div>
+        <h1>Red Wave</h1>
+        <p>Order #789213123</p>
+      </div>
+
+      <span class="restaurant-mark">RW</span>
+    </header>
+
+    <div id="notification" class="notification hidden">
+      Your order is now ready for pickup!
+    </div>
+
+    <main>
+      <section id="tracker" class="screen active">
+        <h2>Order Tracker</h2>
+
+        <div class="status-box">
+          <p id="status">Received</p>
+
+          <strong id="time">
+            Estimated completion: Loading...
+          </strong>
+
+          <small id="countdown">
+            Calculating remaining time...
+          </small>
+
+          <small id="currentTime">
+            Current time: Loading...
+          </small>
+
+          <small id="lastUpdated">
+            Last updated just now
+          </small>
+        </div>
+
+        <div class="progress">
+          <span class="step current" id="stepReceived">
+            1. Received
+          </span>
+
+          <span class="step" id="stepPreparing">
+            2. Preparing
+          </span>
+
+          <span class="step" id="stepReady">
+            3. Ready
+          </span>
+
+          <span class="step" id="stepPicked">
+            4. Picked up
+          </span>
+        </div>
+
+        <div class="map-placeholder">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3164.327142886608!2d-120.85853632442945!3d37.523784926578614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809107194950896b%3A0xa4922b2e6110827a!2sRed%20Wave%20Sushi%20%26%20Poke!5e0!3m2!1sen!2sus!4v1796887349575!5m2!1sen!2sus"
+            width="100%"
+            height="180"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+
+          <strong>Red Wave Restaurant</strong>
+          <span>1 University Circle, Turlock, CA</span>
+        </div>
+
+        <button data-screen="arrival">
+          When You Arrive
+        </button>
+
+        <button data-screen="details">
+          Order Details
+        </button>
+
+        <button data-screen="help">
+          Get Help
+        </button>
+
+        <button id="updateButton" class="primary">
+          Advance Order Status
+        </button>
+
+        <button id="errorButton" class="danger">
+          Test Update Error
+        </button>
+      </section>
+
+      <section id="arrival" class="screen">
+        <h2>When You Arrive</h2>
+
+        <p>
+          Park near the front entrance and show your order number to an employee.
+        </p>
+
+        <p>
+          <strong>Pickup location:</strong>
+          Front counter, shelf B
+        </p>
+
+        <button id="checkInButton" class="primary">
+          Check In
+        </button>
+
+        <button data-screen="tracker">
+          Back to Tracker
+        </button>
+      </section>
+
+      <section id="details" class="screen">
+        <h2>Your Order</h2>
+
+        <p>Veggie Roll × 1</p>
+        <p>Poke Bowl - Regular × 2</p>
+        <p>Visa ending in 1234</p>
+        <p><strong>Total: $13.87</strong></p>
+
+        <button data-screen="tracker">
+          Back to Tracker
+        </button>
+      </section>
+
+      <section id="help" class="screen">
+        <h2>Get Help</h2>
+
+        <p>
+          You can ask the restaurant about a delay, missing item, or cancellation.
+        </p>
+
+        <p>
+          <strong>Restaurant phone:</strong>
+          (209) 555-0123
+        </p>
+
+        <button data-screen="tracker">
+          Back to Tracker
+        </button>
+      </section>
+
+      <section id="error" class="screen">
+        <h2>Update Unavailable</h2>
+
+        <p>
+          We could not update your order status. Please try again or contact the restaurant.
+        </p>
+
+        <button id="retryButton" class="primary">
+          Try Again
+        </button>
+
+        <button data-screen="help">
+          Get Help
+        </button>
+      </section>
+
+      <section id="confirmation" class="screen">
+        <h2>Order Picked Up</h2>
+
+        <p>
+          Your order has been checked in and picked up successfully.
+        </p>
+
+        <button data-screen="tracker">
+          Back to Tracker
+        </button>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

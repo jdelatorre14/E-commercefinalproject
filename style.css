@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #e9e9e9;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+.phone {
+  width: 390px;
+  min-height: 720px;
+  margin: 25px auto;
+  background: white;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px #999;
+}
+
+header {
+  background: #e85d64;
+  color: white;
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1,
+header p {
+  margin: 0;
+}
+
+header p {
+  margin-top: 6px;
+}
+
+.restaurant-mark {
+  background: white;
+  color: #e85d64;
+  padding: 12px 8px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+main {
+  padding: 22px;
+}
+
+.screen {
+  display: none;
+}
+
+.screen.active {
+  display: block;
+}
+
+.status-box {
+  padding: 18px;
+  margin: 18px 0;
+  background: #fff1f1;
+  border-left: 6px solid #e85d64;
+}
+
+.status-box p {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0 0 8px;
+}
+
+.status-box strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.status-box small {
+  display: block;
+  color: #666;
+  margin-top: 6px;
+}
+
+.progress {
+  display: grid;
+  gap: 7px;
+  margin: 15px 0 20px;
+}
+
+.step {
+  padding: 8px;
+  border-radius: 5px;
+  background: #eee;
+  color: #777;
+}
+
+.step.current,
+.step.completed {
+  background: #d8f2df;
+  color: #176b32;
+  font-weight: bold;
+}
+
+.map-placeholder {
+  background: #dcebc9;
+  border: 1px solid #a8bd91;
+  padding: 12px;
+  margin: 18px 0;
+  border-radius: 8px;
+}
+
+.map-placeholder iframe {
+  width: 100%;
+  height: 180px;
+  border: 0;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.map-placeholder span {
+  display: block;
+  margin-top: 5px;
+  font-size: 13px;
+}
+
+.notification {
+  background: #176b32;
+  color: white;
+  padding: 12px 20px;
+  font-size: 14px;
+}
+
+.hidden {
+  display: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin: 7px 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.primary {
+  background: #e85d64;
+  color: white;
+}
+
+.danger {
+  background: #555;
+  color: white;
+}
+
+button:not(.primary):not(.danger) {
+  background: #eee;
+}
